@@ -1,3 +1,11 @@
 ![Lost and Found Logo](https://github.com/diogocordeiro/LostAndFound/blob/master/Logo/Logo640x225.png)
 
-Welcome to the LostAndFound wiki!
+***
+
+# O que é o Lost And Found Project?
+
+Serviços de Lost and Found são muito comuns ao redor do mundo principalmente em estabelecimentos com uma grande circulação de pessoas como por exemplo aeroportos, parques, shopping, lojas de grande porte, prédios comerciais, estações de metro, trem e etc. Esse serviço funciona basicamente com um local físico, onde pessoas que perderam alguma coisa podem ir reclamar o item perdido, de outro lado pessoas que encontraram algum item podem ir devolver este item no local, para que se o dono aparecer ele possa recuperar o item
+
+Um serviço online de Lost And Found pode ser uma maneria ideal de conectar pessoas que perderam alguma coisa com pessoas que acharam algo. Desenvolver uma plataforma online onde seja possível conectar pessoas que perderam algum item com outros usuários que encontraram algum item é o objetivo principal deste projeto. Utilizar técnicas modernas de desenvolvimento web junto com um design moderno e leve vai tornar o ambiente atrativo mesmo em plataformas mobiles, o que será um diferencial importante ao final do projeto.
+
+***
