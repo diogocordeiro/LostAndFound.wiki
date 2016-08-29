@@ -10,3 +10,7 @@ Um serviço online de Lost And Found pode ser uma maneria ideal de conectar pess
 
 
 ***
+
+### Seções
+1. <a href="https://github.com/diogocordeiro/LostAndFound/wiki/Membros"><b>Membros</a><br>
+1. <a href="#"><b> Documento de Visão</a>
