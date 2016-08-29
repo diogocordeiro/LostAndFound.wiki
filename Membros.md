@@ -30,7 +30,7 @@
     <td>Paulinely Morgan</td>
     <td>HTML - CSS - JAVASCRIPT - jQuery - PHP - MySql</td>
 <td>15h semanais</td>
-<td><Prensencial, Chat/td>
+<td><Prensencial, Chat</td>
   </tr>
  <tr>
     <td>Wagner de Lima</td>
