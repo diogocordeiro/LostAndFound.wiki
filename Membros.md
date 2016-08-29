@@ -29,7 +29,7 @@
  <tr>
     <td>Paulinely Morgan</td>
     <td>HTML - CSS - JAVASCRIPT - jQuery - PHP - MySql</td>
-<td>15h semanais</td>
+<td>10h semanais</td>
 <td>Prensencial, Chat</td>
   </tr>
  <tr>
