@@ -1,0 +1,42 @@
+### Membros
+
+* Ana Raquel
+* Diogo Cordeiro
+* Paulinely Morgan
+* Wagner de Lima
+
+***
+### Tabela de Competências
+<table>
+  <tr>
+    <td><b>Membros</td>
+    <td><b>Competências</td>
+    <td><b>Disponibilidade</td>
+    <td><b>Comunicação</td>
+  </tr>
+  <tr>
+    <td>Ana Raquel</td>
+    <td></td>
+<td></td>
+<td></td>
+  </tr>
+ <tr>
+    <td>Diogo Cordeiro</td>
+    <td>HTML - CSS - BOOTSTRAP - JAVASCRIPT - PHP</td>
+<td>15h semanais</td>
+<td>Presencial, Chat</td>
+  </tr>
+ <tr>
+    <td>Paulinely Morgan</td>
+    <td></td>
+<td></td>
+<td></td>
+  </tr>
+ <tr>
+    <td>Wagner de Lima</td>
+    <td></td>
+<td></td>
+<td></td>
+  </tr>
+
+</table>
