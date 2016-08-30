@@ -23,8 +23,8 @@
  <tr>
     <td>Diogo Cordeiro</td>
     <td>HTML - CSS - BOOTSTRAP - JAVASCRIPT - PHP</td>
-<td>15h semanais</td>
-<td>Presencial, Chat</td>
+<td>10h semanais</td>
+<td>Prensencial, Chat</td>
   </tr>
  <tr>
     <td>Paulinely Morgan</td>
