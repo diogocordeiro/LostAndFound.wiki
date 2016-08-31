@@ -16,9 +16,9 @@
   </tr>
   <tr>
     <td>Ana Raquel</td>
-    <td></td>
-<td></td>
-<td></td>
+    <td>PYTHON - JAVA - UML</td>
+<td>10h semanais</td>
+<td>Presencial,Chat</td>
   </tr>
  <tr>
     <td>Diogo Cordeiro</td>
