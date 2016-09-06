@@ -1,9 +1,9 @@
 ### Membros
 
-* Ana Raquel
-* Diogo Cordeiro
-* Paulinely Morgan
-* Wagner de Lima
+* Ana Raquel (Teste)
+* Diogo Cordeiro (Gerente)
+* Paulinely Morgan (Desenvolvedor)
+* Wagner de Lima (Desenvolvedor)
 
 ***
 ### Tabela de Competências
