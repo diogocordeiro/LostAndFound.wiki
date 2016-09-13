@@ -17,9 +17,12 @@ Um serviço online de Lost And Found pode ser uma maneria ideal de conectar pess
 
 1. <a href="https://github.com/diogocordeiro/LostAndFound/blob/master/Documentos/Visao%20Lost%20%26%20Found%20Project%20Apresenta%C3%A7%C3%A3o.pptx"><b>Apresentação Visão</a><br>
 
+1. <a href="https://github.com/diogocordeiro/LostAndFound/blob/master/Documentos/Hist%C3%B3rias%20de%20Usu%C3%A1rios%20Lost%20%26%20Found%20Project.pdf"><b>Histórias de Usuário</a><br>
+
+1. <a href="https://github.com/diogocordeiro/LostAndFound/blob/master/Documentos/Testes%20de%20Aceita%C3%A7%C3%A3o%20Lost%20And%20Found%20Project.pdf"><b>Testes de Aceitação</a><br>
+
+1. <a href="https://github.com/diogocordeiro/LostAndFound/blob/master/Documentos/Prototipo%20de%20Interface%20Lost%20And%20Found%20Project.pdf"><b>Protótipos de Interface</a><br>
 
 
-<br>
 
 
-3. <a href="#"><b> Documento de Visão</a>
