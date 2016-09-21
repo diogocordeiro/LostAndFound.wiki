@@ -34,9 +34,9 @@
   </tr>
  <tr>
     <td>Wagner de Lima</td>
-    <td><HTML - CSS - JAVASCRIPT - ANGULARJS - PYTHON/td>
+    <td>HTML - CSS - JAVASCRIPT - jQuery - PHP - MySql</td>
 <td>10h semanais</td>
-<td>Presencial, Chat</td>
+<td>Prensencial, Chat</td>
   </tr>
 
 </table>
