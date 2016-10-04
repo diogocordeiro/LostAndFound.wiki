@@ -1,4 +1,4 @@
-![Lost and Found Logo](https://github.com/diogocordeiro/LostAndFound/blob/master/Documentos/Logo/Logo640x225.png)
+![Lost and Found Logo](https://github.com/diogocordeiro/LostAndFound/blob/master/Documentos/Logo/logo.png)
 
 ***
 
